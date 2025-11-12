@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**clohertyg/clohertyg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
 
-Here are some ideas to get you started:
+# Grace Cloherty
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## M.S. in Applied Sciences Student, Loyola University Chicago
+
+### Get to Know Me:
+
+## Current Research: LCCJ Spatial Analysis of Chicago Crime data
+
+## Interests: Combining social and statistcal sciences to answer real-world questions supported by real data!
+
